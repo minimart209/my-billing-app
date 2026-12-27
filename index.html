@@ -34,8 +34,6 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 <div class="row"><div><label>Qty</label><input id="qty" type="number" min="1" value="1"></div><div style="align-self:end"><button class="btn" id="addItem">বিলে যোগ</button></div></div>
 <button class="btn light" id="scanBtn" type="button">📷 Barcode Scan</button><video id="camera" playsinline></video><p class="muted" id="scanStatus"></p></div>
 </div>
-<div class="card"><h2>বিলের তালিকা</h2><div style="overflow:auto"><table><thead><tr><th>পণ্য</th><th>Qty</th><th>দাম</th><th class="right">মোট</th><th></th></tr></thead><tbody id="cartRows"><tr><td colspan="5" class="muted">এখনও কোনো পণ্য যোগ হয়নি</td></tr></tbody></table></div>
-<div class="row" style="margin-top:12px"><div>সর্বমোট</div><div class="right total" id="grandTotal">₹0.00</div></div>
 <div class="row no-print" id="cartActions"><button class="btn" id="saveBill">বিল সেভ + PDF/Print</button><button class="btn danger" id="clearCart">মুছুন</button></div></div>
 <div class="card" id="invoice" style="display:none"></div>
 </section>
